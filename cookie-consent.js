@@ -36,6 +36,7 @@
     if (gtmRequested) return;
 
     gtmRequested = true;
+    window.gtag('js', new Date());
     window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
 
     const script = document.createElement('script');
