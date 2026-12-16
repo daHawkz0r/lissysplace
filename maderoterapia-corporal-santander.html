@@ -347,8 +347,31 @@
       <div class="footer-legal">
         <span>© 2026 Elisabeth Recio Studio (Lissy's Place). Todos los derechos reservados.</span>
         <span><a href="index.html">Inicio</a> · Maderoterapia corporal · Santander</span>
+        <a href="privacidad-y-cookies.html">Privacidad y cookies</a>
+        <button class="cookie-preferences-trigger" type="button" data-cookie-preferences>Configurar cookies</button>
       </div>
     </div>
   </footer>
+  <aside id="cookie-consent" class="cookie-consent" role="region" aria-live="polite" aria-labelledby="cookie-consent-title" aria-describedby="cookie-consent-description" hidden>
+    <div class="cookie-consent__inner">
+      <h2 id="cookie-consent-title">Preferencias de cookies</h2>
+      <p id="cookie-consent-description">Usamos almacenamiento necesario para recordar esta elección. Google Analytics solo se activará si aceptas las cookies de analítica; puedes rechazarlas o cambiar tu preferencia más tarde. Consulta nuestra <a href="privacidad-y-cookies.html#cookies">política de cookies</a> y <a href="privacidad-y-cookies.html#privacidad">política de privacidad</a>.</p>
+      <div class="cookie-consent__actions">
+        <button type="button" data-cookie-accept>Aceptar analítica</button>
+        <button type="button" data-cookie-reject>Rechazar analítica</button>
+        <button type="button" data-cookie-configure aria-expanded="false" aria-controls="cookie-consent-settings">Configurar</button>
+        <button type="button" data-cookie-close>Seguir sin elegir</button>
+      </div>
+      <form id="cookie-consent-settings" class="cookie-consent__settings" hidden>
+        <label for="cookie-analytics">
+          <input id="cookie-analytics" name="analytics" type="checkbox">
+          Permitir Google Analytics para ayudarnos a entender el uso de la web.
+        </label>
+        <button type="submit">Guardar preferencias</button>
+      </form>
+      <p id="cookie-consent-status" class="cookie-consent__status" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+  <script src="cookie-consent.js" defer></script>
 </body>
 </html>
