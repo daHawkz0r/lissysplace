@@ -83,7 +83,6 @@
   }
 
   banner.querySelector('[data-cookie-accept]')?.addEventListener('click', () => saveConsent(true));
-  banner.querySelector('[data-cookie-reject]')?.addEventListener('click', () => saveConsent(false));
   banner.querySelector('[data-cookie-close]')?.addEventListener('click', () => {
     banner.hidden = true;
   });

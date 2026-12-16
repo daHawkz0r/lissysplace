@@ -656,7 +656,7 @@ footer {
   z-index: 200;
   inset: auto 0 0;
   border-top: 1px solid var(--border-hairline);
-  background: var(--bg-paper);
+  background: var(--bg-sand);
   box-shadow: 0 -0.5rem 2rem rgba(35, 33, 30, 0.14);
 }
 
@@ -707,6 +707,16 @@ footer {
 .cookie-consent button:hover,
 .cookie-consent button:focus-visible {
   background: var(--bg-sand);
+}
+
+.cookie-consent button[data-cookie-accept] {
+  background: var(--accent-moss);
+  color: var(--bg-paper);
+}
+
+.cookie-consent button[data-cookie-accept]:hover,
+.cookie-consent button[data-cookie-accept]:focus-visible {
+  background: var(--accent-hover);
 }
 
 .cookie-consent__settings {
