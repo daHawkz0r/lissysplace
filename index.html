@@ -47,7 +47,7 @@
     "description": "Estudio de estética y bienestar en Santander especializado en Masaje Kobido, Lifting Japonés, cuidado facial coreano y maquillaje profesional.",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Calle San Francisco, 4 (Interior Mikkum)",
+      "streetAddress": "Mikkum, Calle San Francisco, 4",
       "addressLocality": "Santander",
       "addressRegion": "Cantabria",
       "postalCode": "39002",
@@ -340,7 +340,7 @@
 
             <div class="info-block">
               <span class="info-label">Dirección</span>
-              <p class="studio-address">Calle San Francisco, 4 (Espacio Mikkum)<br>39002 Santander, Cantabria</p>
+              <p class="studio-address">Mikkum, Calle San Francisco, 4<br>39002 Santander, Cantabria</p>
             </div>
 
             <div class="info-block">
@@ -366,7 +366,7 @@
 
             <div>
               <span class="info-label">Google Maps · Cómo Llegar</span>
-              <div class="map-address">Calle San Francisco, 4</div>
+              <div class="map-address">Mikkum, Calle San Francisco, 4</div>
               <div class="map-city">Centro · 39002 Santander, Cantabria</div>
               
               <a href="https://maps.app.goo.gl/GNFUdVmTCLXpxu1h9" class="btn-outline" target="_blank" rel="noopener">
@@ -411,9 +411,32 @@
       <div class="footer-legal">
         <span>© 2026 Elisabeth Recio Studio (Lissy's Place). Todos los derechos reservados.</span>
         <span>Masaje Kobido · Lifting Japonés · Estética en Santander</span>
+        <a href="privacidad-y-cookies.html">Privacidad y cookies</a>
+        <button class="cookie-preferences-trigger" type="button" data-cookie-preferences>Configurar cookies</button>
       </div>
     </div>
   </footer>
+
+  <aside id="cookie-consent" class="cookie-consent" role="region" aria-live="polite" aria-labelledby="cookie-consent-title" aria-describedby="cookie-consent-description" hidden>
+    <div class="cookie-consent__inner">
+      <h2 id="cookie-consent-title">Preferencias de cookies</h2>
+      <p id="cookie-consent-description">La analítica solo se activa si la aceptas. Consulta nuestra <a href="privacidad-y-cookies.html#cookies">política de cookies</a> y <a href="privacidad-y-cookies.html#privacidad">política de privacidad</a>.</p>
+      <div class="cookie-consent__actions">
+        <button type="button" data-cookie-accept>Aceptar</button>
+        <button type="button" data-cookie-configure aria-expanded="false" aria-controls="cookie-consent-settings">Configurar</button>
+        <button type="button" data-cookie-close>Seguir sin elegir</button>
+      </div>
+      <form id="cookie-consent-settings" class="cookie-consent__settings" hidden>
+        <label for="cookie-analytics">
+          <input id="cookie-analytics" name="analytics" type="checkbox">
+          Permitir Google Analytics para ayudarnos a entender el uso de la web.
+        </label>
+        <button type="submit">Guardar preferencias</button>
+      </form>
+      <p id="cookie-consent-status" class="cookie-consent__status" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+  <script src="cookie-consent.js" defer></script>
 
 </body>
 </html>
